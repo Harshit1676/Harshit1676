@@ -1,18 +1,64 @@
-# 💫 About Me:
-🌌 I’m currently working on<br><br>Building projects in Machine Learning<br>Strengthening problem-solving skills through DSA using C++<br>Developing an Adaptive AI Tutor (Personalized Learning System)<br><br>👯 I’m looking to collaborate on<br><br>Machine Learning & AI-based projects<br>Open-source contributions related to DSA, AI/ML, and intelligent systems<br><br>🤝 I’m looking for help with<br><br>Advanced Machine Learning & model optimization<br>MLOps & DevOps for deployment and scalability<br>Designing real-world AI systems<br><br>🌱 I’m currently learning<br><br>Machine Learning (core concepts + implementation)<br>Data Structures & Algorithms using C++<br>Writing efficient and optimized code<br><br>💬 Ask me about<br><br>C++, Java, and DSA fundamentals<br>Beginner to intermediate Machine Learning<br>AI-based project development<br>Communication and presentation skills<br><br>⚡ Fun fact<br><br>I’m working towards becoming an AI/ML Engineer and aiming for a high-impact career in tech 🚀
+# Harshit Pandey
 
+**B.Tech Computer Science & Engineering at Lovely Professional University**
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/harshitx_pandey) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/harshit-pandey-43a18a330) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/harshitpandey167620) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/Harshit-Pandey-1272) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/tech_harshit) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/28445329) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Harshit_pandey1) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harshitpandey167620@gmail.com) 
+I build software that makes machine learning usable, from webcam-based coaching to visual tools for learning how models work. I’m looking for software engineering and AI/ML internships.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Harshit1676&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Harshit1676&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Harshit1676&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**[Try CropHealthAI](https://crophealthai-app.streamlit.app/Disease_Detection) · [Explore projects](#explore-projects) · [LinkedIn](https://www.linkedin.com/in/harshitpandey1676/)**
 
----
-[![](https://komarev.com/ghpvc/?username=Harshit1676&icon=0&color=0)](https://visitcount.itsvg.in)
+## Explore projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Expand a project to see how it works, then jump into the demo, setup guide, or source.
+
+<details open>
+<summary><strong>CropHealthAI</strong> · Computer vision you can try</summary>
+
+Upload a crop image in the Streamlit app to see the model’s predicted class. I fine-tuned EfficientNetB0 on 22 crop pest and disease classes and measured **70.3% validation accuracy**.
+
+**[Open the app](https://crophealthai-app.streamlit.app/Disease_Detection)** · [View source](https://github.com/Harshit1676/CropHealthAI)
+
+</details>
+
+<details>
+<summary><strong>Biomechanics Coach</strong> · From webcam frames to movement feedback</summary>
+
+The local app uses MediaPipe landmarks and configurable rules to give feedback on exercises such as squats, deadlifts, and planks. FastAPI sends live results to the Streamlit interface over a WebSocket.
+
+```mermaid
+flowchart TD
+    camera["Webcam frame"] --> pose["MediaPipe landmarks"]
+    pose --> rules["Joint angles and YAML rules"]
+    rules --> feedback["Feedback and rep tracking"]
+    feedback --> ui["Streamlit via WebSocket"]
+```
+
+[Run locally](https://github.com/Harshit1676/-biomechanics-coach#installation) · [Browse the exercise rules](https://github.com/Harshit1676/-biomechanics-coach/tree/main/rules)
+
+</details>
+
+<details>
+<summary><strong>ML Playground</strong> · Change the settings and see what the model learns</summary>
+
+I’m building an interactive learning app where you can change a dataset or training parameter and inspect the effect on a model. React displays the controls and plots. FastAPI serves a separate Python ML engine.
+
+**Try it locally.** Load the same linear regression dataset twice using a fixed seed. Change only the learning rate, then compare the loss curves.
+
+[Run the playground locally](https://github.com/Harshit1676/ml-playground#local-development-windows-powershell) · [Read the architecture](https://github.com/Harshit1676/ml-playground/blob/main/docs/ARCHITECTURE.md)
+
+</details>
+
+<details>
+<summary><strong>Priority Task Scheduler</strong> · A C++ scheduling simulation</summary>
+
+Inspect how a min-heap picks the next task and how aging raises the effective priority of waiting tasks. Try changing the aging window in the sample input and compare execution order and wait times.
+
+[Open the sample input](https://github.com/Harshit1676/DSA_TASK_SCHEDULER/blob/main/sample_input.txt) · [Build and run the simulator](https://github.com/Harshit1676/DSA_TASK_SCHEDULER#build-instructions)
+
+</details>
+
+## What I work with
+
+**Software** · Python, C++, FastAPI, React, TypeScript  
+**Machine learning** · NumPy, scikit-learn, TensorFlow, OpenCV, MediaPipe
+
+[Browse my GitHub activity](https://github.com/Harshit1676?tab=overview#contribution-graph) · [Connect on LinkedIn](https://www.linkedin.com/in/harshitpandey1676/)
