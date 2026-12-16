@@ -13,7 +13,7 @@ Expand a project to see how it works, then jump into the demo, setup guide, or s
 <details open>
 <summary><strong>CropHealthAI</strong> · Computer vision you can try</summary>
 
-Upload a crop image in the Streamlit app to see the model’s predicted class. I fine-tuned EfficientNetB0 on 22 crop pest and disease classes and measured **70.3% validation accuracy**.
+Upload a crop image in the Streamlit app to see the model’s predicted class. I fine-tuned EfficientNetB0 on 22 crop pest and disease classes and measured **84.6% validation accuracy**.
 
 **[Open the app](https://crophealthai-app.streamlit.app/Disease_Detection)** · [View source](https://github.com/Harshit1676/CropHealthAI)
 
