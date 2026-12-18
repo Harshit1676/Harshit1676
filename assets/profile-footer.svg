@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 104" role="img" aria-label="From problem to prototype to tested software">
+  <path d="M0 25C210 87 389 37 560 20C722 4 824 15 960 39V104H0Z" fill="#112536"/>
+  <path d="M0 49C192 3 363 52 575 65C774 78 860 14 960 24V104H0Z" fill="#194448" opacity=".75"/>
+  <path d="M0 58C201 22 394 74 585 73C745 71 855 25 960 38" fill="none" stroke="#70d2bd" opacity=".55"/>
+  <text x="480" y="81" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#e1f7f4">From problem to prototype to tested software</text>
+</svg>
