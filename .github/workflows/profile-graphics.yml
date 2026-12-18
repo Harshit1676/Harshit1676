@@ -1,0 +1,35 @@
+name: Refresh profile graphics
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/render_profile_activity.py
+      - .github/workflows/profile-graphics.yml
+  schedule:
+    - cron: '24 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-graphics
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python3 scripts/render_profile_activity.py
+      - name: Publish changed graphics only
+        run: |
+          git add assets/github-stats.svg assets/contribution-trail.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public GitHub profile graphics"
+          git pull --rebase origin main
+          git push origin HEAD:main
