@@ -1,4 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 258" role="img" aria-label="Harshit Pandey, Software Engineering and Applied AI">
+  <style><![CDATA[
+    #signal-line { stroke-dasharray: 16 280; animation: signal 6s ease-in-out infinite; }
+    #signal-node { animation: beacon 6s ease-in-out infinite; }
+    @keyframes signal { 0% { stroke-dashoffset: 35; opacity: 0; } 20% { opacity: .95; } 68%,100% { stroke-dashoffset: -225; opacity: 0; } }
+    @keyframes beacon { 0%,45%,100% { opacity: .15; } 57% { opacity: .85; } 80% { opacity: .15; } }
+    @media (prefers-reduced-motion: reduce) { #signal-line, #signal-node { animation: none; opacity: 0; } }
+  ]]></style>
   <defs>
     <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#10192b"/><stop offset="1" stop-color="#142d3b"/></linearGradient>
     <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M 26 0 H 0 V 26" fill="none" stroke="#82e4d1" stroke-opacity=".13"/></pattern>
@@ -8,6 +15,8 @@
     <rect width="960" height="258" fill="url(#bg)"/>
     <path d="M605 0h355v258H568z" fill="url(#grid)"/>
     <path d="M647 52h82l50 50h70 M710 194h62l47-47h69 M792 42v24 M865 196v21h58" fill="none" stroke="#6bdbc7" stroke-opacity=".56" stroke-width="2" stroke-linecap="round"/>
+    <path id="signal-line" d="M647 52h82l50 50h70" fill="none" stroke="#b0fff0" stroke-width="3" stroke-linecap="round" opacity="0"/>
+    <circle id="signal-node" cx="849" cy="102" r="11" fill="none" stroke="#8af4dd" opacity="0"/>
     <g fill="#152e3b" stroke="#8af4dd" stroke-width="2"><circle cx="647" cy="52" r="5"/><circle cx="849" cy="102" r="6"/><circle cx="710" cy="194" r="5"/><circle cx="888" cy="147" r="6"/><circle cx="792" cy="42" r="4"/><circle cx="923" cy="217" r="4"/></g>
     <rect x="54" y="47" width="29" height="3" rx="1.5" fill="#8af4dd"/>
     <text x="54" y="86" fill="#a9e5da" font-family="monospace" font-size="16" letter-spacing="3">DEVELOPER PORTFOLIO</text>
