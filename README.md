@@ -1,14 +1,19 @@
 ![Harshit Pandey | Software Engineering and Applied AI](assets/profile-header.svg)
 
-I’m a Computer Science and Engineering student at Lovely Professional University. I build software around machine learning models: APIs that serve predictions, dashboards that make them useful, and workflows that let people review the results.
+I’m a Computer Science and Engineering student at Lovely Professional University. I build APIs, dashboards, and review tools that make machine learning useful.
 
-**[Flagship project](#flagship--smartomnisentinel) · [Other projects](#selected-projects) · [LinkedIn](https://www.linkedin.com/in/harshitpandey1676/)**
+**[Flagship](#smartomnisentinel) · [Project explorer](#project-explorer) · [Tech stack](#tech-stack) · [GitHub activity](https://github.com/Harshit1676?tab=overview#contribution-graph) · [LinkedIn](https://www.linkedin.com/in/harshitpandey1676/)**
 
-## Flagship · SmartOmniSentinel
+## SmartOmniSentinel
 
-**A computer vision system that flags possible fights in video for human review.**
+**FLAGSHIP PROJECT · COMPUTER VISION**
 
-The model flags a clip; an operator watches the evidence and decides whether to confirm or dismiss the incident. The FastAPI backend handles clip review and stores incident decisions in PostgreSQL.
+A video review system that flags possible fights. An operator sees the evidence clip and decides whether to confirm or dismiss the incident.
+
+**[Explore the repository](https://github.com/Harshit1676/SmartOmniSentinel)** · [Windows setup](https://github.com/Harshit1676/SmartOmniSentinel/blob/main/LOCAL_SETUP.md)
+
+<details>
+<summary><strong>▶ Follow a clip through the system</strong></summary>
 
 ```mermaid
 flowchart LR
@@ -17,21 +22,74 @@ flowchart LR
     M --> R["Operator reviews clip"]
 ```
 
-**Stack:** Python · PyTorch · YOLOv8 Pose · ByteTrack · FastAPI · PostgreSQL · Docker Compose
+YOLOv8 Pose extracts keypoints, ByteTrack follows people across frames, and a PyTorch GRU scores the sequence. The FastAPI dashboard gives the operator a clip to review and records the decision in PostgreSQL.
 
-**[Explore the repository](https://github.com/Harshit1676/SmartOmniSentinel)** · [Windows setup](https://github.com/Harshit1676/SmartOmniSentinel/blob/main/LOCAL_SETUP.md) · [Engineering review](https://github.com/Harshit1676/SmartOmniSentinel/blob/main/PROJECT_REVIEW.md)
+</details>
 
-## Selected projects
+<details>
+<summary><strong>▶ See why a person makes the final call</strong></summary>
 
-- **[Adaptive AI Tutor](https://github.com/Harshit1676/adaptive-ai-tutor)** · Upload study notes, ask questions, and check the cited page in the original document. Also generates quizzes and tracks progress. `Next.js` `FastAPI` `Qdrant`
-- **[OpsPilot AI](https://github.com/Harshit1676/opspilot-ai)** · A local incident-response demo: inspect evidence from a simulated service failure, approve a proposed repair, and verify recovery before closing the incident. `Python` `FastAPI` `MCP` `SQLite`
-- **[CropHealthAI](https://github.com/Harshit1676/CropHealthAI)** · Classifies crop diseases and pests from images. The Streamlit interface lets you inspect a prediction one image at a time. `TensorFlow` `EfficientNetB0` `Streamlit`
-- **[ML Playground](https://github.com/Harshit1676/ml-playground)** · An interactive tool for learning how models train. Change a linear regression setting and compare the loss curves. `React` `TypeScript` `FastAPI`
+A flagged clip is a suggestion, not a confirmed incident. The dashboard keeps confirmation and dismissal separate from the model’s prediction so the operator can reject a false alert. [Read the engineering review](https://github.com/Harshit1676/SmartOmniSentinel/blob/main/PROJECT_REVIEW.md) for the demo’s limitations.
 
-## Tools I use
+</details>
 
-**Languages:** Python, C++, TypeScript, SQL  
-**Apps and data:** FastAPI, React, Next.js, PostgreSQL, SQLite, Docker  
-**Machine learning:** PyTorch, TensorFlow, scikit-learn, OpenCV
+## Project explorer
 
-I’m interested in software engineering and applied AI internships. [Connect on LinkedIn](https://www.linkedin.com/in/harshitpandey1676/) or [browse my repositories](https://github.com/Harshit1676?tab=repositories).
+Expand a project to see what it does and where to start.
+
+<details>
+<summary><strong>Adaptive AI Tutor</strong> · Chat with study notes</summary>
+
+Upload a document, ask a question, and use the citation to check the original page. The app also generates quizzes and tracks progress.
+
+**Try this:** Upload a short set of notes, ask a question about a specific passage, and check the cited page against the answer.
+
+`Next.js` `FastAPI` `Qdrant` · **[Source and setup](https://github.com/Harshit1676/adaptive-ai-tutor)**
+
+</details>
+
+<details>
+<summary><strong>OpsPilot AI</strong> · Investigate a simulated service failure</summary>
+
+The dashboard collects evidence, lets an operator approve a proposed repair, and runs a fresh health check to verify recovery.
+
+**Try this:** Start an investigation in deterministic mode, then compare the evidence, repair receipt, and final health check.
+
+`Python` `FastAPI` `MCP` `SQLite` · **[Classroom walkthrough](https://github.com/Harshit1676/opspilot-ai/blob/main/docs/CLASSROOM_DEMO.md)** · [Source](https://github.com/Harshit1676/opspilot-ai)
+
+</details>
+
+<details>
+<summary><strong>CropHealthAI</strong> · Inspect a crop image prediction</summary>
+
+An EfficientNetB0 classifier identifies crop diseases and pests. The Streamlit interface displays the result alongside the risk assessment.
+
+`TensorFlow` `EfficientNetB0` `Streamlit` · **[Source](https://github.com/Harshit1676/CropHealthAI)**
+
+</details>
+
+<details>
+<summary><strong>ML Playground</strong> · Compare model training runs</summary>
+
+Change the training settings and see how a linear regression model responds.
+
+**Try this:** Use the same dataset seed for two runs, change only the learning rate, and compare the loss curves.
+
+`React` `TypeScript` `FastAPI` · **[Source and setup](https://github.com/Harshit1676/ml-playground)**
+
+</details>
+
+## Tech stack
+
+<details>
+<summary><strong>▶ Expand languages, tools, and libraries</strong></summary>
+
+| Area | Tools |
+| :--- | :--- |
+| Languages | Python, C++, TypeScript, SQL |
+| Apps and data | FastAPI, React, Next.js, PostgreSQL, SQLite, Docker |
+| Machine learning | PyTorch, TensorFlow, scikit-learn, OpenCV |
+
+</details>
+
+Interested in software engineering and applied AI internships. **[Connect on LinkedIn](https://www.linkedin.com/in/harshitpandey1676/)** · [Browse all repositories](https://github.com/Harshit1676?tab=repositories)
