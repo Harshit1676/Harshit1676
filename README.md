@@ -1,64 +1,37 @@
-# Harshit Pandey
+![Harshit Pandey | Software Engineering and Applied AI](assets/profile-header.svg)
 
-**B.Tech Computer Science & Engineering at Lovely Professional University**
+I’m a Computer Science and Engineering student at Lovely Professional University. I build software around machine learning models: APIs that serve predictions, dashboards that make them useful, and workflows that let people review the results.
 
-I build software that makes machine learning usable, from webcam-based coaching to visual tools for learning how models work. I’m looking for software engineering and AI/ML internships.
+**[Flagship project](#flagship--smartomnisentinel) · [Other projects](#selected-projects) · [LinkedIn](https://www.linkedin.com/in/harshitpandey1676/)**
 
-**[Try CropHealthAI](https://crophealthai-app.streamlit.app/Disease_Detection) · [Explore projects](#explore-projects) · [LinkedIn](https://www.linkedin.com/in/harshitpandey1676/)**
+## Flagship · SmartOmniSentinel
 
-## Explore projects
+**A computer vision system that flags possible fights in video for human review.**
 
-Expand a project to see how it works, then jump into the demo, setup guide, or source.
-
-<details open>
-<summary><strong>CropHealthAI</strong> · Computer vision you can try</summary>
-
-Upload a crop image in the Streamlit app to see the model’s predicted class. I fine-tuned EfficientNetB0 on 22 crop pest and disease classes and measured **84.6% validation accuracy**.
-
-**[Open the app](https://crophealthai-app.streamlit.app/Disease_Detection)** · [View source](https://github.com/Harshit1676/CropHealthAI)
-
-</details>
-
-<details>
-<summary><strong>Biomechanics Coach</strong> · From webcam frames to movement feedback</summary>
-
-The local app uses MediaPipe landmarks and configurable rules to give feedback on exercises such as squats, deadlifts, and planks. FastAPI sends live results to the Streamlit interface over a WebSocket.
+The model flags a clip; an operator watches the evidence and decides whether to confirm or dismiss the incident. The FastAPI backend handles clip review and stores incident decisions in PostgreSQL.
 
 ```mermaid
-flowchart TD
-    camera["Webcam frame"] --> pose["MediaPipe landmarks"]
-    pose --> rules["Joint angles and YAML rules"]
-    rules --> feedback["Feedback and rep tracking"]
-    feedback --> ui["Streamlit via WebSocket"]
+flowchart LR
+    V["Video"] --> P["Pose and tracking"]
+    P --> M["Sequence classification"]
+    M --> R["Operator reviews clip"]
 ```
 
-[Run locally](https://github.com/Harshit1676/-biomechanics-coach#installation) · [Browse the exercise rules](https://github.com/Harshit1676/-biomechanics-coach/tree/main/rules)
+**Stack:** Python · PyTorch · YOLOv8 Pose · ByteTrack · FastAPI · PostgreSQL · Docker Compose
 
-</details>
+**[Explore the repository](https://github.com/Harshit1676/SmartOmniSentinel)** · [Windows setup](https://github.com/Harshit1676/SmartOmniSentinel/blob/main/LOCAL_SETUP.md) · [Engineering review](https://github.com/Harshit1676/SmartOmniSentinel/blob/main/PROJECT_REVIEW.md)
 
-<details>
-<summary><strong>ML Playground</strong> · Change the settings and see what the model learns</summary>
+## Selected projects
 
-I’m building an interactive learning app where you can change a dataset or training parameter and inspect the effect on a model. React displays the controls and plots. FastAPI serves a separate Python ML engine.
+- **[Adaptive AI Tutor](https://github.com/Harshit1676/adaptive-ai-tutor)** · Upload study notes, ask questions, and check the cited page in the original document. Also generates quizzes and tracks progress. `Next.js` `FastAPI` `Qdrant`
+- **[OpsPilot AI](https://github.com/Harshit1676/opspilot-ai)** · A local incident-response demo: inspect evidence from a simulated service failure, approve a proposed repair, and verify recovery before closing the incident. `Python` `FastAPI` `MCP` `SQLite`
+- **[CropHealthAI](https://github.com/Harshit1676/CropHealthAI)** · Classifies crop diseases and pests from images. The Streamlit interface lets you inspect a prediction one image at a time. `TensorFlow` `EfficientNetB0` `Streamlit`
+- **[ML Playground](https://github.com/Harshit1676/ml-playground)** · An interactive tool for learning how models train. Change a linear regression setting and compare the loss curves. `React` `TypeScript` `FastAPI`
 
-**Try it locally.** Load the same linear regression dataset twice using a fixed seed. Change only the learning rate, then compare the loss curves.
+## Tools I use
 
-[Run the playground locally](https://github.com/Harshit1676/ml-playground#local-development-windows-powershell) · [Read the architecture](https://github.com/Harshit1676/ml-playground/blob/main/docs/ARCHITECTURE.md)
+**Languages:** Python, C++, TypeScript, SQL  
+**Apps and data:** FastAPI, React, Next.js, PostgreSQL, SQLite, Docker  
+**Machine learning:** PyTorch, TensorFlow, scikit-learn, OpenCV
 
-</details>
-
-<details>
-<summary><strong>Priority Task Scheduler</strong> · A C++ scheduling simulation</summary>
-
-Inspect how a min-heap picks the next task and how aging raises the effective priority of waiting tasks. Try changing the aging window in the sample input and compare execution order and wait times.
-
-[Open the sample input](https://github.com/Harshit1676/DSA_TASK_SCHEDULER/blob/main/sample_input.txt) · [Build and run the simulator](https://github.com/Harshit1676/DSA_TASK_SCHEDULER#build-instructions)
-
-</details>
-
-## What I work with
-
-**Software** · Python, C++, FastAPI, React, TypeScript  
-**Machine learning** · NumPy, scikit-learn, TensorFlow, OpenCV, MediaPipe
-
-[Browse my GitHub activity](https://github.com/Harshit1676?tab=overview#contribution-graph) · [Connect on LinkedIn](https://www.linkedin.com/in/harshitpandey1676/)
+I’m interested in software engineering and applied AI internships. [Connect on LinkedIn](https://www.linkedin.com/in/harshitpandey1676/) or [browse my repositories](https://github.com/Harshit1676?tab=repositories).
