@@ -2,7 +2,7 @@
 
 I’m a Computer Science and Engineering student at Lovely Professional University. I build APIs, dashboards, and review tools that make machine learning useful.
 
-**[Flagship](#smartomnisentinel) · [Project explorer](#project-explorer) · [Tech stack](#tech-stack) · [GitHub activity](#github-statistics) · [LinkedIn](https://www.linkedin.com/in/harshitpandey1676/)**
+**[Flagship](#smartomnisentinel) · [Project explorer](#project-explorer) · [Skill roadmap](#skill-roadmap) · [Tech stack](#tech-stack) · [GitHub activity](#github-statistics) · [LinkedIn](https://www.linkedin.com/in/harshitpandey1676/)**
 
 ## SmartOmniSentinel
 
@@ -79,18 +79,36 @@ Change the training settings and see how a linear regression model responds.
 
 </details>
 
+## Skill roadmap
+
+| Track | Progress | Where I’ve used it |
+| :--- | :--- | :--- |
+| **Computer vision** | `■■■□` Built and evaluated | [SmartOmniSentinel](https://github.com/Harshit1676/SmartOmniSentinel) · pose tracking and clip review |
+| **Machine learning** | `■■■□` Trained and validated | [CropHealthAI](https://github.com/Harshit1676/CropHealthAI) · transfer learning for crop image classification |
+| **Full-stack development** | `■■■□` Built end to end | [ML Playground](https://github.com/Harshit1676/ml-playground) · React controls and a FastAPI backend |
+| **RAG and LLM apps** | `■■■□` Built and iterating | [Adaptive AI Tutor](https://github.com/Harshit1676/adaptive-ai-tutor) · document search and page citations |
+| **DevOps and reliability** | `■■□□` Building depth | [OpsPilot AI](https://github.com/Harshit1676/opspilot-ai) · Docker and a tested incident workflow |
+| **DSA in C++** | `■■□□` Ongoing practice | [Priority Task Scheduler](https://github.com/Harshit1676/DSA_TASK_SCHEDULER) · heaps and priority aging |
+
+<sub>The bars show project stages, not percentages of mastery.</sub>
+
 ## Tech stack
 
-<details>
-<summary><strong>▶ Expand languages, tools, and libraries</strong></summary>
+### Programming languages
 
-| Area | Tools |
-| :--- | :--- |
-| Languages | Python, C++, TypeScript, SQL |
-| Apps and data | FastAPI, React, Next.js, PostgreSQL, SQLite, Docker |
-| Machine learning | PyTorch, TensorFlow, scikit-learn, OpenCV |
+![C++, Python, Java, SQL, TypeScript](assets/stack-languages.svg)
 
-</details>
+### Web frameworks and libraries
+
+![FastAPI, React, Next.js, Tailwind CSS](assets/stack-frameworks.svg)
+
+### Databases and tools
+
+![PostgreSQL, SQLite, Qdrant, Docker, GitHub Actions](assets/stack-data.svg)
+
+### AI and machine learning
+
+![PyTorch, TensorFlow, scikit-learn, OpenCV, NumPy](assets/stack-ml.svg)
 
 Interested in software engineering and applied AI internships. **[Connect on LinkedIn](https://www.linkedin.com/in/harshitpandey1676/)** · [Browse all repositories](https://github.com/Harshit1676?tab=repositories)
 
