@@ -2,7 +2,7 @@
 
 I’m a Computer Science and Engineering student at Lovely Professional University. I build APIs, dashboards, and review tools that make machine learning useful.
 
-**[Flagship](#smartomnisentinel) · [Project explorer](#project-explorer) · [Tech stack](#tech-stack) · [GitHub activity](https://github.com/Harshit1676?tab=overview#contribution-graph) · [LinkedIn](https://www.linkedin.com/in/harshitpandey1676/)**
+**[Flagship](#smartomnisentinel) · [Project explorer](#project-explorer) · [Tech stack](#tech-stack) · [GitHub activity](#github-statistics) · [LinkedIn](https://www.linkedin.com/in/harshitpandey1676/)**
 
 ## SmartOmniSentinel
 
@@ -93,3 +93,15 @@ Change the training settings and see how a linear regression model responds.
 </details>
 
 Interested in software engineering and applied AI internships. **[Connect on LinkedIn](https://www.linkedin.com/in/harshitpandey1676/)** · [Browse all repositories](https://github.com/Harshit1676?tab=repositories)
+
+## GitHub statistics
+
+[![Harshit’s public GitHub contribution totals, repository count, and monthly activity](assets/github-stats.svg)](https://github.com/Harshit1676?tab=overview#contribution-graph)
+
+## Contribution activity
+
+[![Animated trail over Harshit’s GitHub contribution calendar](assets/contribution-trail.svg)](https://github.com/Harshit1676?tab=overview#contribution-graph)
+
+<sub>Refreshed daily from the contributions shown on my public GitHub profile.</sub>
+
+![From problem to prototype to tested software](assets/profile-footer.svg)
