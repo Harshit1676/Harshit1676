@@ -2,7 +2,7 @@
 
 I’m a Computer Science and Engineering student at Lovely Professional University. I build APIs, dashboards, and review tools that make machine learning useful.
 
-**[Flagship](#smartomnisentinel) · [Project explorer](#project-explorer) · [Skill roadmap](#skill-roadmap) · [Tech stack](#tech-stack) · [GitHub activity](#github-statistics) · [LinkedIn](https://www.linkedin.com/in/harshitpandey1676/)**
+**[Flagship](#smartomnisentinel) · [Project explorer](#project-explorer) · [Skill build-out](#skill-build-out) · [Tech stack](#tech-stack) · [GitHub activity](#github-statistics) · [LinkedIn](https://www.linkedin.com/in/harshitpandey1676/)**
 
 ## SmartOmniSentinel
 
@@ -79,18 +79,18 @@ Change the training settings and see how a linear regression model responds.
 
 </details>
 
-## Skill roadmap
+## Skill build-out
 
-| Track | Progress | Where I’ve used it |
-| :--- | :--- | :--- |
-| **Computer vision** | `■■■□` Built and evaluated | [SmartOmniSentinel](https://github.com/Harshit1676/SmartOmniSentinel) · pose tracking and clip review |
-| **Machine learning** | `■■■□` Trained and validated | [CropHealthAI](https://github.com/Harshit1676/CropHealthAI) · transfer learning for crop image classification |
-| **Full-stack development** | `■■■□` Built end to end | [ML Playground](https://github.com/Harshit1676/ml-playground) · React controls and a FastAPI backend |
-| **RAG and LLM apps** | `■■■□` Built and iterating | [Adaptive AI Tutor](https://github.com/Harshit1676/adaptive-ai-tutor) · document search and page citations |
-| **DevOps and reliability** | `■■□□` Building depth | [OpsPilot AI](https://github.com/Harshit1676/opspilot-ai) · Docker and a tested incident workflow |
-| **DSA in C++** | `■■□□` Ongoing practice | [Priority Task Scheduler](https://github.com/Harshit1676/DSA_TASK_SCHEDULER) · heaps and priority aging |
+| Track | Progress |
+| :--- | :--- |
+| **ML fundamentals** · NumPy, scikit-learn, PyTorch | `██████████` Foundations applied |
+| **Full-stack** · Next.js, TypeScript, FastAPI, PostgreSQL | `████████░░` Built end to end |
+| **Computer vision** · [SmartOmniSentinel](https://github.com/Harshit1676/SmartOmniSentinel) | `████████░░` Built and evaluated |
+| **RAG & LLM apps** · [Adaptive AI Tutor](https://github.com/Harshit1676/adaptive-ai-tutor) | `███████░░░` Built and iterating |
+| **DSA in C++** · [Priority Task Scheduler](https://github.com/Harshit1676/DSA_TASK_SCHEDULER) | `██████░░░░` Ongoing practice |
+| **DevOps & reliability** · [OpsPilot AI](https://github.com/Harshit1676/opspilot-ai) | `████░░░░░░` Building depth |
 
-<sub>The bars show project stages, not percentages of mastery.</sub>
+<sub>Bars indicate stages; they’re not percentages of mastery.</sub>
 
 ## Tech stack
 
