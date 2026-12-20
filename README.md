@@ -2,6 +2,8 @@
 
 I’m a Computer Science and Engineering student at Lovely Professional University. I build APIs, dashboards, and review tools that make machine learning useful.
 
+**[Visit my portfolio ↗](https://harshit-pandey-portfolio.vercel.app/)** · Interactive project demos and résumé
+
 **[Flagship](#smartomnisentinel) · [Project explorer](#project-explorer) · [Skill build-out](#skill-build-out) · [Tech stack](#tech-stack) · [GitHub activity](#github-statistics) · [LinkedIn](https://www.linkedin.com/in/harshitpandey1676/)**
 
 ## SmartOmniSentinel
