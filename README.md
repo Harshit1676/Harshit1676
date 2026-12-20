@@ -4,6 +4,8 @@ I’m a Computer Science and Engineering student at Lovely Professional Universi
 
 **[Visit my portfolio ↗](https://harshit-pandey-portfolio.vercel.app/)** · Interactive project demos and résumé
 
+I’m open to contributing to real-world software and applied AI projects. **[Pitch a project idea](https://harshit-pandey-portfolio.vercel.app/#contact)** if you’d like to collaborate.
+
 **[Flagship](#smartomnisentinel) · [Project explorer](#project-explorer) · [Skill build-out](#skill-build-out) · [Tech stack](#tech-stack) · [GitHub activity](#github-statistics) · [LinkedIn](https://www.linkedin.com/in/harshitpandey1676/)**
 
 ## SmartOmniSentinel
