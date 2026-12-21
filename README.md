@@ -2,7 +2,7 @@
 
 I’m a Computer Science and Engineering student at Lovely Professional University. I build APIs, dashboards, and review tools that make machine learning useful.
 
-**[Visit my portfolio ↗](https://harshit-pandey-portfolio.vercel.app/)** · Interactive project demos and résumé
+**[Visit my portfolio ↗](https://harshit-pandey-portfolio.vercel.app/)** · **[Résumé and career timeline ↗](https://harshit-pandey-portfolio.vercel.app/#resume)**
 
 I’m open to contributing to real-world software and applied AI projects. **[Pitch a project idea](https://harshit-pandey-portfolio.vercel.app/#contact)** if you’d like to collaborate.
 
